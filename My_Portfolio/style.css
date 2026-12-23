@@ -1,0 +1,8 @@
+body { font-family: Arial; margin: 0; background-color: #f4f1fa; text-align: center; }
+nav { background-color: #4b2e83; padding: 14px; }
+nav a { color: white; margin: 0 10px; text-decoration: none; }
+nav a:hover { color: gold; }
+section { background-color: white; margin: 20px; padding: 20px; border-radius: 10px; }
+img { border-radius: 10px; }
+ul { list-style: none; padding: 0; }
+button { background-color: #4b2e83; color: white; border: none; padding: 10px 20px; }
